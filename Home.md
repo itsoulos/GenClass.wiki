@@ -77,7 +77,9 @@ The outcome of the compilation is the executable genclass under the directory bi
 
 10. -f foldcount. The integer parameter foldcount specifies the number of fold to be used for cross validation. The default value for this parameter is 0 (no cross validation).
 
-11. -o method: The string parameter method specifies the output method for the executable. The available options are
+11. -r seed: The integer parameter seed specifies the seed for the random number generator. It can assume any integer value.
+
+12. -o method: The string parameter method specifies the output method for the executable. The available options are
 
 (a) simple. The program prints output only on termination. 
 
@@ -85,4 +87,3 @@ The outcome of the compilation is the executable genclass under the directory bi
 
 (c) full. The program prints in every generation detailed information about the optimization procedure as well as classification error for every distinct class of the problem.
 
-12. -r seed: The integer parameter seed specifies the seed for the random number generator. It can assume any integer value.
