@@ -178,7 +178,7 @@ CLASS ERROR = 13.64%
 # References
 
 [1] R.G. Andrzejak, K. Lehnertz, F. Mormann, C. Rieke, P. David, and C. E. Elger, Indications of nonlinear deterministic
-and finite-dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state, Phys. Rev. E** 64**, pp. 1-8, 2001.
+and finite-dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state, Phys. Rev. E ** 64**, pp. 1-8, 2001.
 
 [2] Giannakeas, N., Tsipouras, M.G., Tzallas, A.T.,Kyriakidi, K., Tsianou, Z.E., Manousou, P., Hall, A., Karvounis, E.C., Tsianos, V., Tsianos, E. A clustering based method for collagen proportional area extraction in liver biopsy images (2015) Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology
 Society, EMBS, 2015-November, art. no. 7319047, pp. 3097-3100.
