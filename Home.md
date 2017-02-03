@@ -1,3 +1,4 @@
+# Documentation of GenClass software
 1. [Inroduction page](https://github.com/itsoulos/GenClass/wiki/1.-Introduction)
 
 2. [Format of the dataset](https://github.com/itsoulos/GenClass/wiki/2.-Dataset-format)
@@ -8,4 +9,4 @@
 
 5. [Experimental results and comparisons](https://github.com/itsoulos/GenClass/wiki/5.-Experimental-results)
 
-6. 
+6. [A typical example](https://github.com/itsoulos/GenClass/wiki/6.-A-typical-example)
