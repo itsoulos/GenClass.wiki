@@ -2,4 +2,6 @@
 
 2. [Format of the dataset](https://github.com/itsoulos/GenClass/wiki/2.-Dataset-format)
 
-3. 
+3. [Example of a BNF grammar used in Grammatical Evolution](https://github.com/itsoulos/GenClass/wiki/3.-Example-Grammar)
+
+4. 
