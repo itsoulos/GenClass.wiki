@@ -87,7 +87,46 @@ The outcome of the compilation is the executable genclass under the directory bi
 
 (c) full. The program prints in every generation detailed information about the optimization procedure as well as classification error for every distinct class of the problem.
 
-
+# 5 Experimental results
+In order to measure the efficiency of the proposed method a series of experiments were conducted on some common classification problems.  For all the experiments we have used 10-fold and they were conducted 30 times using different seed for the random generator each time and averages were taken. 
+For our experiments we have used the following parameters:
+1. Number of chromosomes: 200
+2. Number of generations: 500
+3. Selection rate: 90%
+4. Mutation rate: 5%
+The following datasets were used 
+1. Wine dataset. The wine recognition dataset contains data from wine chemical analysis. It contains 178 examples of 13 features each.
+2. Glass dataset. The dataset contains glass component analysis for glass pieces that belong to 6 classes. 
+3. Pima dataset. The Pima Indians Diabetes dataset contains 768 examples of 8 attributes with two categories.
+4. Ionosphere dataset. The ionosphere dataset (ION in the following tables) contains data from the Johns Hopkins Ionosphere database. 
+\item Eeg dataset. The EEG dataset described in \cite{key-20} is used here. The dataset consists of five sets
+(denoted as Z, O, N, F and S) each containing 100 single-channel EEG segments each having 23.6 sec duration.
+\item Spiral artificial data: This dataset contains 1000 two-dimensional examples that belong to two classes (500 examples
+each). The number of the features is 2. 
+\item Wisconsin diagnostic breast cancer: The Wisconsin diagnostic breast
+cancer dataset (WDBC) contains data for breast tumors. It contains
+569 training examples of 30 features each that are classified into
+two categories.
+\item Fertility Data Set (FERT): 100 volunteers provide a semen sample analyzed
+according to the WHO 2010 criteria. It contains 100 examples of 10 features each.
+\item Regions Data Set:Regions Dataset is created from liver biopsy images
+of patients with hepatitis C \cite{Regions}. The dataset includes 600 samples belonging into 6 classes.
+\item Thyroid Data Set:  Thyroid disease records\cite{Thyroid} with 7200 patterns of 21 features each.
+\item Parkinsons Data Set:This dataset\cite{Parkinson} is composed of a range of biomedical voice measurements from 31 people, 23 with Parkinson's
+disease. 
+\item Abalone Data Set: A dataset to predict the age of abalone from physical measurements \cite{Abalone}.
+\item Satellite image Data Set (Satimage): The database consists of the multi-spectral values of pixels in 3x3 neighbourhoods in a satellite image,
+and the classification associated with the central pixel in each neighborhood.The dataset contains 6635 patterns.
+\item Dermatology Data Set:      The aim is used for the Eryhemato-Squamous Disease. The dataset contains 366 patterns with 33 features each.
+\end{enumerate}
+The results from the experiments are displayed in table \ref{tab:Experimental-results}.
+The column DATASET denotes the name of the dataset. The column NEURAL stands for the average test error from the application of neural network
+to the corresponding dataset. The number of weights (hidden nodes) for the neural network was set to 10 and a BFGS variant due to Powell
+\cite{Powell} was used to train the network. The column RBF denotes the average test error from the application of a Radial Basis Function
+network to the dataset. The number of hidden nodes for this network was also set to 10. Finally, the column GENCLASS
+denotes the average test error from the application of the proposed method to the dataset. As it can be deduced from the results, the
+proposed can improve classification accuracy in the majority of the used datasets. 
+ 
 
 # 6 A typical example 
 
