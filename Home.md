@@ -108,7 +108,7 @@ The following datasets were used
 3. Pima dataset. The Pima Indians Diabetes dataset contains 768 examples of 8 attributes with two categories.
 4. Ionosphere dataset. The ionosphere dataset (ION in the following tables) contains data from the Johns Hopkins Ionosphere database. 
 
-5. Eeg dataset. The EEG dataset described in \cite{key-20} is used here. The dataset consists of five sets 
+5. Eeg dataset. The EEG dataset described in [1] is used here. The dataset consists of five sets 
 (denoted as Z, O, N, F and S) each containing 100 single-channel EEG segments each having 23.6 sec duration.
 
 6. Spiral artificial data: This dataset contains 1000 two-dimensional examples that belong to two classes (500 examples each). The number of the features is 2. 
@@ -117,20 +117,20 @@ The following datasets were used
 
 8. Fertility Data Set (FERT): 100 volunteers provide a semen sample analysed according to the WHO 2010 criteria. It contains 100 examples of 10 features each.
 
-9. Regions Data Set:Regions Dataset is created from liver biopsy images of patients with hepatitis C \cite{Regions}. The dataset includes 600 samples belonging into 6 classes.
+9. Regions Data Set:Regions Dataset is created from liver biopsy images of patients with hepatitis C [2]. The dataset includes 600 samples belonging into 6 classes.
 
-10. Thyroid Data Set:  Thyroid disease records\cite{Thyroid} with 7200 patterns of 21 features each.
+10. Thyroid Data Set:  Thyroid disease records[3] with 7200 patterns of 21 features each.
 
-11. Parkinsons Data Set:This dataset\cite{Parkinson} is composed of a range of biomedical voice measurements from 31 people, 23 with Parkinson's disease.
+11. Parkinsons Data Set:This dataset[4] is composed of a range of biomedical voice measurements from 31 people, 23 with Parkinson's disease.
  
-12. Abalone Data Set: A dataset to predict the age of abalone from physical measurements \cite{Abalone}.
+12. Abalone Data Set: A dataset to predict the age of abalone from physical measurements[5].
 
 13. Satellite image Data Set (Satimage): The database consists of the multi-spectral values of pixels in 3x3 neighbourhoods in a satellite image, and the classification associated with the central pixel in each neighbourhood.The dataset contains 6635 patterns.
 
 14. Dermatology Data Set:      The aim is used for the Eryhemato-Squamous Disease. The dataset contains 366 patterns with 33 features each.
 
 The results from the experiments are displayed in table \ref{tab:Experimental-results}.
-The column DATASET denotes the name of the dataset. The column NEURAL stands for the average test error from the application of neural network to the corresponding dataset. The number of weights (hidden nodes) for the neural network was set to 10 and a BFGS variant due to Powell \cite{Powell} was used to train the network. The column RBF denotes the average test error from the application of a Radial Basis Function network to the dataset. The number of hidden nodes for this network was also set to 10. Finally, the column GENCLASS  denotes the average test error from the application of the proposed method to the dataset. As it can be deduced from the results, the
+The column DATASET denotes the name of the dataset. The column NEURAL stands for the average test error from the application of neural network to the corresponding dataset. The number of weights (hidden nodes) for the neural network was set to 10 and a BFGS variant due to Powell[6] was used to train the network. The column RBF denotes the average test error from the application of a Radial Basis Function network to the dataset. The number of hidden nodes for this network was also set to 10. Finally, the column GENCLASS  denotes the average test error from the application of the proposed method to the dataset. As it can be deduced from the results, the
 proposed can improve classification accuracy in the majority of the used datasets. 
  
 
@@ -175,3 +175,16 @@ CLASS ERROR = 13.64%
  102    3    
 
   21   50  
+# References
+
+1. Eeg
+
+2. Regions
+
+3. Thyroid
+
+4. Parkinson
+
+5. Abalone.
+
+6. Powell
