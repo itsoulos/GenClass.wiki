@@ -90,10 +90,15 @@ The outcome of the compilation is the executable genclass under the directory bi
 # 5 Experimental results
 In order to measure the efficiency of the proposed method a series of experiments were conducted on some common classification problems.  For all the experiments we have used 10-fold and they were conducted 30 times using different seed for the random generator each time and averages were taken. 
 For our experiments we have used the following parameters:
+
 1. Number of chromosomes: 200
+
 2. Number of generations: 500
+
 3. Selection rate: 90%
+
 4. Mutation rate: 5%
+
 The following datasets were used 
 1. Wine dataset. The wine recognition dataset contains data from wine chemical analysis. It contains 178 examples of 13 features each.
 2. Glass dataset. The dataset contains glass component analysis for glass pieces that belong to 6 classes. 
