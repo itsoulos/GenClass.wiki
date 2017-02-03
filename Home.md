@@ -4,4 +4,6 @@
 
 3. [Example of a BNF grammar used in Grammatical Evolution](https://github.com/itsoulos/GenClass/wiki/3.-Example-Grammar)
 
-4. 
+4. [Distribution and installation procedures](https://github.com/itsoulos/GenClass/wiki/4.--Distribution)
+
+5.
