@@ -129,7 +129,7 @@ The following datasets were used
 13. Satellite image Data Set (Satimage): The database consists of the multi-spectral values of pixels in 3x3 neighbourhoods in a satellite image, and the classification associated with the central pixel in each neighbourhood.The dataset contains 6635 patterns.
 
 14. Dermatology Data Set:      The aim is used for the Eryhemato-Squamous Disease. The dataset contains 366 patterns with 33 features each.
-
+![Table of results](https://github.com/itsoulos/GenClass/blob/master/table.jpg)
 The results from the experiments are displayed in table \ref{tab:Experimental-results}.
 The column DATASET denotes the name of the dataset. The column NEURAL stands for the average test error from the application of neural network to the corresponding dataset. The number of weights (hidden nodes) for the neural network was set to 10 and a BFGS variant due to Powell[6] was used to train the network. The column RBF denotes the average test error from the application of a Radial Basis Function network to the dataset. The number of hidden nodes for this network was also set to 10. Finally, the column GENCLASS  denotes the average test error from the application of the proposed method to the dataset. As it can be deduced from the results, the
 proposed can improve classification accuracy in the majority of the used datasets. 
