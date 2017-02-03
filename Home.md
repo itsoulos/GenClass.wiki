@@ -177,14 +177,17 @@ CLASS ERROR = 13.64%
   21   50  
 # References
 
-1. Eeg
+[1] R.G. Andrzejak, K. Lehnertz, F. Mormann, C. Rieke, P. David, and C. E. Elger, Indications of nonlinear deterministic
+and finite-dimensional structures in time series of brain electrical activity: Dependence on recording region and brain state, Phys. Rev. E** 64**, pp. 1-8, 2001.
 
-2. Regions
+[2] Giannakeas, N., Tsipouras, M.G., Tzallas, A.T.,Kyriakidi, K., Tsianou, Z.E., Manousou, P., Hall, A., Karvounis, E.C., Tsianos, V., Tsianos, E. A clustering based method for collagen proportional area extraction in liver biopsy images (2015) Proceedings of the Annual International Conference of the IEEE Engineering in Medicine and Biology
+Society, EMBS, 2015-November, art. no. 7319047, pp. 3097-3100.
 
-3. Thyroid
+[3]Quinlan,J.R., Compton,P.J., Horn,K.A., and Lazurus,L. (1986).  Inductive knowledge acquisition: A case study. 
+In Proceedings of the Second Australian Conference on Applications of Expert Systems. Sydney, Australia. 
 
-4. Parkinson
+[4] Max A. Little, Patrick E. McSharry, Eric J. Hunter, Lorraine O. Ramig (2008),  'Suitability of dysphonia measurements for telemonitoring of Parkinson's disease', IEEE Transactions on Biomedical Engineering **56**, pp. 1015-1022, 2009.
 
-5. Abalone.
+[5] Warwick J Nash, Tracy L Sellers, Simon R Talbot, Andrew J Cawthorn and Wes B Ford (1994) The Population Biology of Abalone (Haliotis species) in Tasmania. I. Blacklip Abalone (H. rubra) from the North Coast and Islands of Bass Strait, Sea Fisheries Division, Technical Report No. 48 (ISSN 1034-3288)
 
-6. Powell
+[6] M.J.D. Powell, A Tolerant Algorithm for Linearly Constrained Optimization Calculations, Mathematical Programming **45**, pp 547, 1989.
