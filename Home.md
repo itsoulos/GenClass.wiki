@@ -106,7 +106,8 @@ The following datasets were used
 2. Glass dataset. The dataset contains glass component analysis for glass pieces that belong to 6 classes. 
 
 3. Pima dataset. The Pima Indians Diabetes dataset contains 768 examples of 8 attributes with two categories.
-4. Ionosphere dataset. The ionosphere dataset (ION in the following tables) contains data from the Johns Hopkins Ionosphere database. 
+
+4. Ionosphere dataset. The ionosphere dataset  contains data from the Johns Hopkins Ionosphere database. 
 
 5. Eeg dataset. The EEG dataset described in [1] is used here. The dataset consists of five sets 
 (denoted as Z, O, N, F and S) each containing 100 single-channel EEG segments each having 23.6 sec duration.
