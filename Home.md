@@ -89,7 +89,7 @@ The outcome of the compilation is the executable genclass under the directory bi
 
 
 
-# 5 A typical example 
+# 6 A typical example 
 
 Consider the Ionosphere dataset available from the Machine Learning Repository in the following URL: http://www.ics.uci.edu/~mlearn/MLRepository.html. The ionosphere dataset contains data from the Johns Hopkins Ionosphere database. The two-class dataset contains 351 examples of 34 features each. The datasets has been divided into two files, ionosphere.train and ionosphere.test under directory examples. A typical run for the GenClass will be
 
