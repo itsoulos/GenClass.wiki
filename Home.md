@@ -6,4 +6,6 @@
 
 4. [Distribution and installation procedures](https://github.com/itsoulos/GenClass/wiki/4.--Distribution)
 
-5.
+5. [Experimental results and comparisons](https://github.com/itsoulos/GenClass/wiki/5.-Experimental-results)
+
+6. 
